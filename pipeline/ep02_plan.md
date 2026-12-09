@@ -7,7 +7,7 @@ Riparte dalla fine dell'EP01: Max è sul bus a mezzanotte, gli zombie si sono gi
 Max si lancia dal finestrino del bus in corsa e rotola sull'asfalto. Dietro di lui il bus inchioda e le porte si aprono.
 VO: "I jumped out of a moving bus... and that was the EASY part."
 
-## Struttura (circa 60 s, 3 colpi di scena)
+## Struttura (50-59 s, mai oltre il minuto; 3 colpi di scena)
 1. Fuga nel **centro città** (i grattacieli nuovi): gli zombie corrono, Max si infila nella **stazione di polizia**.
 2. Dentro c'è un agente umano che lo salva e chiude la porta. Sollievo.
 3. **Colpo di scena 1**: sul monitor delle telecamere gli zombie *non* attaccano nessuno. Fanno salire le persone sul bus... per **proteggerle**.
@@ -26,3 +26,7 @@ VO: "I jumped out of a moving bus... and that was the EASY part."
 - Nuove scene: corsa nel centro, interno della stazione di polizia (stanza con monitor), ingresso dell'ospedale con porta a vetri (riflesso).
 - Personaggio nuovo: l'agente di polizia (umano, poi sospetto).
 - Riutilizzare il cast, gli zombie spaventosi, le luci (dusk/night) e la pipeline dell'EP01.
+
+## Da fare prima di girare
+- **Cambiare la voce narrante** (non più af_heart): scegliere con Pietro la voce nuova.
+- Durata totale tra 50 e 59 secondi.
